@@ -1,56 +1,167 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emberlane — игры</title>
-<meta name="description" content="Emberlane — разработчик игр для Android и браузера.">
-<style>
-  :root { --bg:#12151b; --card:#1b2029; --line:#2a313d; --text:#e8ebf0; --dim:#98a2b3; --accent:#6fe0b5; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text);
-         font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:48px 16px 64px; }
-  h1 { font-size:34px; margin:0 0 6px; letter-spacing:.5px; }
-  h2 { font-size:15px; margin:40px 0 12px; color:var(--dim); font-weight:600;
-       text-transform:uppercase; letter-spacing:1.2px; }
-  p { margin:0 0 12px; }
-  .lead { color:var(--dim); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; margin-bottom:12px; }
-  .card h3 { margin:0 0 6px; font-size:19px; }
-  .card p { color:var(--dim); }
-  .links { display:flex; flex-wrap:wrap; gap:8px 18px; margin:0; }
-  a { color:var(--accent); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  footer { margin-top:40px; color:var(--dim); font-size:14px; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Emberlane Studio — независимый разработчик мобильных игр и приложений. Откройте наши головоломки, игры и полезные инструменты для Android.">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="canonical" href="https://emberlane-gamedev.github.io/">
+  <meta property="og:url" content="https://emberlane-gamedev.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emberlane Studio — игры и приложения">
+  <meta property="og:description" content="Мобильные игры и приложения для Android: пазлы, головоломки, экшен и полезные инструменты.">
+  <title>Emberlane Studio — игры и приложения</title>
+  <!-- При необходимости добавьте выданный Google Search Console meta-тег проверки сайта здесь. -->
+  <style>
+    :root{--ink:#172e28;--green:#124437;--green-deep:#173e35;--muted:#58695f;--cream:#f6f1e7;--white:#fffcf5;--line:#deded0;--gold:#ab713e;--shadow:0 20px 60px #253c3012;--radius:28px;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--cream);font-family:var(--sans);color:var(--ink);font-size:16px;line-height:1.55}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #b77c40;outline-offset:5px}a:hover{text-decoration:none}h1,h2,h3,p{margin:0}img{max-width:100%;display:block}.wrap{max-width:1180px;width:calc(100% - 64px);margin:0 auto}.top{padding:21px 0;border-bottom:1px solid #deded080}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:inline-flex;align-items:center;gap:12px;font-size:23px;font-weight:650;letter-spacing:-.7px;line-height:1}.brand-mark{width:37px;height:37px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:#fff4d8;font-family:var(--serif);font-size:29px;font-style:italic;box-shadow:inset 0 0 0 1px #ffffff18}.brand-text{display:flex;flex-direction:column;gap:5px}.brand-text small{font-size:9px;letter-spacing:3.3px;font-weight:650;text-transform:uppercase;color:var(--muted)}.links{display:flex;align-items:center;gap:32px;font-size:14px;color:var(--muted);font-weight:550}.links a:hover{color:var(--green)}.lang{display:flex;align-items:center;border:1px solid var(--line);border-radius:100px;padding:3px;gap:2px}.lang button{border:0;background:none;color:var(--muted);border-radius:999px;font-weight:650;font-size:12px;padding:7px 10px}.lang button[aria-pressed=true]{background:var(--green);color:white}.hero{padding:84px 0 62px;display:grid;grid-template-columns:1.03fr .97fr;gap:65px;align-items:center}.hero-copy{padding:10px 0}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:720;color:#947148;display:flex;gap:10px;align-items:center;margin-bottom:20px}.eyebrow:before{content:'';width:25px;height:1px;background:#a77b51}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,6.1vw,88px);line-height:1.01;letter-spacing:-3.2px;max-width:700px}.hero h1 em{font-weight:400;color:var(--green);font-style:italic}.hero-copy>p{margin-top:24px;color:var(--muted);font-size:18px;line-height:1.68;max-width:510px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;border-radius:100px;font-size:14px;font-weight:650;transition:transform .18s,background .18s;min-height:48px}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:#0d352b}.btn-secondary{border:1px solid #bac9ba;color:var(--green)}.btn-secondary:hover{background:#efede1}.arrow{font-size:18px;line-height:1}.visual{position:relative;min-height:460px;overflow:hidden;background:radial-gradient(ellipse at 75% 15%,#f2cd84 0,transparent 35%),linear-gradient(135deg,#d9e2d6 0%,#c4d5c6 40%,#8dbaa5 100%);border-radius:34px;isolation:isolate;border:1px solid #88a99545;box-shadow:var(--shadow)}.visual:before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,#ffffff06 0 2px,transparent 2px 6px);pointer-events:none}.sun{position:absolute;background:#fff2ba;box-shadow:0 0 48px #ffda7c94;border-radius:50%;width:115px;height:115px;right:43px;top:24px;opacity:.85}.leaf{position:absolute;border-radius:100% 0 100% 0;transform:rotate(-30deg);background:#5f8c70;filter:drop-shadow(0 5px 12px #29463020)}.leaf.one{height:117px;width:43px;left:8px;top:28px}.leaf.two{height:85px;width:31px;right:11px;bottom:15px;transform:rotate(25deg);background:#487158}.puzzle-board{position:absolute;left:9%;top:12%;width:67%;height:72%;background:#fffcf1;padding:13px;border-radius:13px;transform:rotate(-8deg);box-shadow:1px 23px 42px #294a4250;transition:transform .5s}.visual:hover .puzzle-board{transform:rotate(-5deg) translateY(-2px)}.landscape{height:100%;width:100%;border-radius:6px;position:relative;overflow:hidden;background:linear-gradient(180deg,#c9d9cd 0%,#f0d7a1 53%,#788b77 53%,#355b49 100%);isolation:isolate}.landscape .orb{position:absolute;border-radius:50%;background:#ffedbb;top:8%;right:15%;width:25%;aspect-ratio:1}.landscape .hills{position:absolute;inset:40% -8% -18%;background:#708c76;border-radius:46% 52% 0 0;transform:rotate(-10deg)}.landscape .hills:after{content:'';position:absolute;width:100%;height:85%;top:28%;left:25%;background:#4f7663;border-radius:65% 35% 0 0;transform:rotate(12deg)}.landscape .river{position:absolute;left:36%;top:54%;width:28%;height:70%;background:#b3cbc2;transform:rotate(18deg) skewY(-7deg);border-radius:60% 10% 40% 15%;opacity:.94;z-index:1}.landscape:after{content:'';position:absolute;inset:0;z-index:2;background:repeating-linear-gradient(to right,#384b4058 0 1px,transparent 1px 25%),repeating-linear-gradient(to bottom,#384b4058 0 1px,transparent 1px 25%);pointer-events:none}.tile{position:absolute;z-index:3;top:25%;left:50%;width:25%;height:25%;background:linear-gradient(135deg,#d8ca9e,#a9b69a);box-shadow:0 3px 4px #20382b65;border-radius:2px}.tile:after{content:'';position:absolute;background:inherit;width:35%;height:34%;border-radius:50%;top:33%;right:-18%;box-shadow:2px 0 1px #20382b35}.card-art{position:absolute;width:32%;height:47%;right:7%;bottom:13%;border-radius:14px;border:1px solid #e8dfcb;background:#fff9eb;box-shadow:0 16px 35px #23392d42;display:flex;flex-direction:column;padding:13px;color:#245445;font-family:var(--serif);font-weight:bold;font-size:26px;line-height:1}.card-art.back{transform:rotate(15deg) translate(12px,-12px);background:#4f765d;border:5px solid #fcf8e9;box-shadow:0 15px 25px #294a4040}.card-art.front{transform:rotate(8deg);z-index:4}.card-art.front strong{font-size:clamp(52px,7vw,87px);align-self:center;margin:auto}.card-art.front .corner-last{align-self:flex-end;transform:rotate(180deg)}.visual-stamp{position:absolute;z-index:5;bottom:24px;left:26px;color:#234c3e;font-family:var(--serif);font-style:italic;font-size:15px}.section{padding:70px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:28px}.section h2{font-family:var(--serif);font-size:clamp(34px,4vw,48px);font-weight:400;line-height:1.12;letter-spacing:-1.3px}.section-head p{max-width:460px;color:var(--muted);font-size:15px}.games{display:grid;grid-template-columns:1fr 1fr;gap:22px}.game{background:var(--white);border:1px solid #ded8c8;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 13px 35px #344c3510}.game-art{height:185px;position:relative;overflow:hidden;background:#d3dec9}.game-art.puzzle{background:linear-gradient(120deg,#96b49a,#dce1cb 62%,#eed198)}.picture{position:absolute;width:48%;height:105%;top:8%;left:17%;border:5px solid #fbf7eb;border-radius:5px;transform:rotate(-7deg);background:linear-gradient(170deg,#eacb8b 0%,#f9dfa5 33%,#acc1af 34%,#6f9074 70%,#355d4d 70%);box-shadow:0 16px 22px #27463740;overflow:hidden}.picture:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(to right,#233e3060 0 1px,transparent 1px 20%),repeating-linear-gradient(to bottom,#233e3060 0 1px,transparent 1px 25%)}.picture.mini{width:31%;height:66%;left:60%;top:12%;transform:rotate(12deg);background:linear-gradient(135deg,#f5c99d 0 42%,#c78d62 42% 60%,#6d8d85 60%)}.game-art.solitaire{background:linear-gradient(125deg,#ddc6a9,#f2e4c4 55%,#cbb892)}.playing{position:absolute;width:27%;height:86%;bottom:-10%;background:#fffaf0;border:1px solid #bfa78f;border-radius:10px;box-shadow:0 12px 25px #57462e30;display:flex;flex-direction:column;color:#1f563e;padding:12px;font-family:var(--serif);font-size:24px;font-weight:bold}.playing.one{left:18%;transform:rotate(-17deg);background:#305e48;color:#f8e6bf;border:5px solid #e6d9bb}.playing.two{left:37%;transform:rotate(-3deg)}.playing.three{left:56%;transform:rotate(12deg);color:#ab6739}.playing b{align-self:center;margin:auto;font-size:60px}.game-details{padding:26px 26px 27px;display:flex;flex-direction:column;gap:12px;flex:1}.game-details h3{font-size:25px;font-family:var(--serif);font-weight:500;line-height:1.16;letter-spacing:-.4px}.game-details p{color:var(--muted);line-height:1.65;font-size:15px;flex:1}.status{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#2c6548;letter-spacing:.1px}.status:before{content:'';width:8px;height:8px;background:#659d70;border-radius:50%}.status.dev{color:#8b6a48}.status.dev:before{background:#b58d58}.game-actions{display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin-top:3px}.game-actions .btn{font-size:13px;padding:10px 16px;min-height:42px}.text-link{color:var(--green);font-size:13px;font-weight:650;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8bae94}.text-link:hover{text-decoration-color:var(--green)}.about{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;padding:40px 42px;border-radius:var(--radius);background:var(--green);color:#fffdf2;align-items:start}.about h2{font-size:39px}.about p{color:#d8e6d8;font-size:16px;line-height:1.75}.about a{color:white}.contact{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;padding-top:32px}.contact h2{font-size:32px}.contact p{margin-top:7px;color:var(--muted);font-size:15px}.email{background:#fefaf1;border:1px solid var(--line);padding:17px 22px;border-radius:14px;display:inline-flex;align-items:center;gap:18px;font-size:15px;font-weight:650;color:var(--green);overflow-wrap:anywhere}.email:hover{background:white}.footer{border-top:1px solid var(--line);padding:23px 0 28px;color:var(--muted);font-size:12px}.foot-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}.foot-links{display:flex;gap:22px;flex-wrap:wrap}.foot-links a{border-bottom:1px solid #9db09d}.note{margin-top:14px;font-size:11px;color:#68756b}[hidden]{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%)}
+    @media(max-width:850px){.hero{gap:30px;padding:56px 0 48px}.hero h1{font-size:55px;letter-spacing:-2px}.visual{min-height:340px}.links{gap:19px}.hero-copy>p{font-size:16px}.section{padding:48px 0}.about{gap:28px;padding:33px}.game-art{height:155px}}
+    @media(max-width:650px){.wrap{width:calc(100% - 36px)}.top{padding:15px 0}.nav{gap:13px}.brand{font-size:21px}.brand-mark{width:32px;height:32px;font-size:25px}.brand-text small{font-size:8px;letter-spacing:2.9px}.links{display:none}.lang button{padding:6px 9px}.hero{grid-template-columns:1fr;gap:30px;padding:44px 0 38px}.hero h1{font-size:clamp(47px,12vw,70px);letter-spacing:-2px;max-width:520px}.eyebrow{margin-bottom:13px;font-size:11px}.hero-copy>p{font-size:17px;margin-top:20px}.actions{margin-top:22px}.visual{min-height:320px;aspect-ratio:1.2}.section{padding:42px 0}.section-head{display:block;margin-bottom:22px}.section-head p{margin-top:10px}.games{grid-template-columns:1fr;gap:18px}.game-art{height:178px}.game-details{padding:21px}.about{grid-template-columns:1fr;gap:14px;padding:27px}.about h2{font-size:34px}.contact{display:block;padding-top:27px}.email{margin-top:18px;width:100%;justify-content:space-between}.foot-row{display:block}.foot-links{margin-top:12px}.section h2{font-size:34px}.footer{padding-bottom:23px}.visual-stamp{bottom:18px;left:20px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+    .hero h1{font-size:clamp(48px,5.6vw,82px);letter-spacing:-2.7px}.hero h1 em{display:block}.game-art.sokoban{background:linear-gradient(135deg,#d6bd94,#efdcb6 50%,#b4a07f)}.crate-grid{width:156px;height:156px;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:8px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);background:#8b805f;border-radius:12px;box-shadow:0 12px 30px #4e3b2b45}.crate-grid i{background:#e5d3b6;border-radius:4px;display:grid;place-items:center;position:relative}.crate-grid .crate{background:#b77843;border:3px solid #8e542c;box-shadow:inset 0 0 0 2px #e0ad72}.crate-grid .crate:after{content:'';position:absolute;inset:5px;border:2px solid #e6b781;transform:rotate(45deg)}.crate-grid .goal:after{content:'';border:2px dashed #7e9f74;border-radius:50%;width:23px;height:23px}.crate-grid .player:after{content:'';width:25px;height:25px;border:3px solid #cde0cf;background:#39775c;border-radius:50%}
+    .game-art.sector{background:radial-gradient(ellipse at 50% 74%,#38594d,#182f31 65%,#102028)}.radar{position:absolute;width:175px;height:175px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #75c4a0aa;background:repeating-radial-gradient(circle,#78d6a829 0 1px,transparent 1px 28px),linear-gradient(90deg,transparent 49.5%,#8bccaa44 50%,transparent 50.5%),linear-gradient(0deg,transparent 49.5%,#8bccaa44 50%,transparent 50.5%);box-shadow:0 0 30px #6dd79b20}.radar:after{content:'';position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 25deg,transparent 0 75%,#9ee3a945 98%,#9ee3a977 100%)}.radar i{position:absolute;z-index:1;width:7px;height:7px;border-radius:50%;background:#edb777;box-shadow:0 0 12px #fbcb95}.radar i:nth-child(1){top:24%;left:28%}.radar i:nth-child(2){top:70%;left:75%}.radar i:nth-child(3){top:75%;left:32%}.radar i:nth-child(4){top:22%;left:62%}.radar b{position:absolute;inset:0;display:grid;place-items:center;font-size:39px;font-weight:600;letter-spacing:5px;color:#c6ebba}
+    .utilities{grid-template-columns:repeat(3,minmax(0,1fr))}.utilities .game-details h3{font-size:23px}.utilities .game-art{height:170px}.game-art.fishing{background:linear-gradient(145deg,#b7d2ca,#669e9c)}.weather-card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-8deg);width:170px;height:125px;background:#fff9e6;box-shadow:0 12px 25px #19343d40;border-radius:14px;padding:16px;overflow:hidden}.weather-sun{height:30px;width:30px;background:#e6ad58;border-radius:50%;box-shadow:0 0 0 7px #f4d39555}.weather-bars{display:flex;height:50px;align-items:end;gap:7px;position:absolute;right:13px;top:17px}.weather-bars i{width:8px;height:24px;border-radius:4px;background:#7aa798}.weather-bars i:nth-child(2n){height:37px}.weather-bars i:nth-child(3n){height:47px;background:#397c66}.water-lines{position:absolute;inset:auto -12px -18px;height:65px;background:repeating-radial-gradient(ellipse at top,#78a6a7 0 2px,transparent 3px 14px);transform:rotate(-5deg)}
+    .game-art.shifts{background:linear-gradient(120deg,#afc3b0,#dee3ce)}.calendar-art{position:absolute;left:50%;top:50%;width:153px;height:138px;transform:translate(-50%,-50%) rotate(9deg);border-radius:12px;box-shadow:0 12px 24px #29463c3d;background:#fffbed;overflow:hidden}.calendar-top{height:28px;background:#3e6855;position:relative}.calendar-top:after{content:'';position:absolute;top:11px;left:18px;right:18px;height:5px;background:#b9d1bb;border-radius:5px}.calendar-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:12px}.calendar-grid i{height:17px;border-radius:3px;background:#e6e5d2}.calendar-grid i:nth-child(3n){background:#79a98c}.calendar-grid i:nth-child(7n){background:#dbb776}
+    .game-art.scan{background:linear-gradient(135deg,#b7c5c6,#e1e2d5 70%,#becdbf)}.scanner-art{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-7deg);width:140px;height:140px;border-radius:17px;background:#fffdf1;box-shadow:0 12px 25px #344c4635;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;padding:20px}.scanner-art i{border:6px solid #254b42;border-radius:3px;position:relative}.scanner-art i:after{content:'';position:absolute;inset:7px;background:#254b42;border-radius:1px}.barcode{background:repeating-linear-gradient(90deg,#254b42 0 3px,transparent 3px 6px,#254b42 6px 8px,transparent 8px 12px)}.scanner-art:after{content:'';position:absolute;left:9px;right:9px;top:50%;height:2px;background:#69bd88;box-shadow:0 0 8px #48a66f}
+    @media(max-width:850px){.hero h1{font-size:clamp(48px,6.5vw,62px)}.utilities{grid-template-columns:1fr 1fr}.links{gap:15px}.utilities .game-art{height:155px}}
+    @media(max-width:650px){.hero h1{font-size:clamp(46px,11vw,65px);letter-spacing:-2px}.utilities{grid-template-columns:1fr}.utilities .game-art{height:170px}}
+  </style>
 </head>
 <body>
-<main>
-  <h1>Emberlane</h1>
-  <p class="lead">Разработчик игр для Android и браузера.</p>
-
-  <h2>Игры</h2>
-  <div class="card">
-    <h3>Только толкай</h3>
-    <p>Логическая головоломка: ящики можно только толкать. 100 уровней, пять типов ящиков, задание дня.</p>
-    <p class="links">
-      <a href="https://www.rustore.ru/catalog/app/com.emberlane.pushonly">Скачать в RuStore</a>
-      <a href="https://emberlane-gamedev.github.io/pushonly-privacy/">Политика конфиденциальности</a>
-    </p>
-  </div>
-  <div class="card">
-    <h3>Сектор 9</h3>
-    <p>Шутер на выживание.</p>
-    <p class="links">
-      <a href="https://emberlane-gamedev.github.io/sektor9-privacy/">Политика конфиденциальности</a>
-    </p>
-  </div>
-
-  <h2>Связь</h2>
-  <p><a href="mailto:emberlane.gamedev@gmail.com">emberlane.gamedev@gmail.com</a></p>
-
-  <footer>© Emberlane</footer>
-</main>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Emberlane Studio"><span class="brand-mark" aria-hidden="true">e</span><span class="brand-text">Emberlane<small>Studio</small></span></a>
+      <nav class="links" aria-label="Navigation">
+        <a href="#games"><span data-ru>Игры</span><span data-en hidden>Games</span></a>
+        <a href="#apps"><span data-ru>Приложения</span><span data-en hidden>Apps</span></a>
+        <a href="#about"><span data-ru>О студии</span><span data-en hidden>About</span></a>
+        <a href="#contact"><span data-ru>Контакты</span><span data-en hidden>Contact</span></a>
+      </nav>
+      <div class="lang" aria-label="Language"><button type="button" data-locale="ru" aria-label="Русский" aria-pressed="true">RU</button><button type="button" data-locale="en" aria-label="English" aria-pressed="false">EN</button></div>
+    </div>
+  </header>
+  <main id="home" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span data-ru>Независимая студия</span><span data-en hidden>Independent studio</span></div>
+        <h1 id="hero-title" data-ru>Играть. Открывать. <em>Упрощать.</em></h1>
+        <h1 id="hero-title-en" data-en hidden>Play. Discover. <em>Simplify.</em></h1>
+        <p data-ru>Создаём игры, к которым хочется возвращаться, и приложения, которые помогают каждый день. Откройте мир Emberlane.</p>
+        <p data-en hidden>We create games you’ll want to return to, and useful apps for everyday life. Discover the world of Emberlane.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#games"><span data-ru>Игры и приложения</span><span data-en hidden>Games &amp; apps</span><span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary" href="https://www.rustore.ru/catalog/developer/o1mn24" target="_blank" rel="noopener noreferrer"><span data-ru>Все приложения в RuStore</span><span data-en hidden>All apps on RuStore</span></a>
+        </div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="sun"></div><div class="leaf one"></div><div class="leaf two"></div>
+        <div class="puzzle-board"><div class="landscape"><div class="orb"></div><div class="hills"></div><div class="river"></div><div class="tile"></div></div></div>
+        <div class="card-art back"></div><div class="card-art front"><span>A</span><strong>♣</strong><span class="corner-last">A</span></div>
+        <span class="visual-stamp">Emberlane</span>
+      </div>
+    </section>
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="section-head">
+        <h2 id="games-title"><span data-ru>Наши игры</span><span data-en hidden>Our games</span></h2>
+        <p data-ru>Пазлы, логические задачи и динамичные приключения — выберите игру под настроение.</p><p data-en hidden>Jigsaw puzzles, logic challenges and fast-paced action — find a game for your mood.</p>
+      </div>
+      <div class="games">
+        <article class="game">
+          <div class="game-art puzzle" aria-hidden="true"><div class="picture"></div><div class="picture mini"></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>Пазлы: картины и истории</span><span data-en hidden>Jigsaw Puzzles: Pictures &amp; Stories</span></h3>
+            <p data-ru>Собирайте красивые картины, открывайте главы историй и превращайте собственные фотографии в пазлы. Выбирайте сложность и играйте в своём темпе.</p>
+            <p data-en hidden>Assemble beautiful pictures, unlock story chapters, and turn your own photos into jigsaw puzzles. Choose your difficulty and play at your own pace.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.puzzles" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://emberlane-gamedev.github.io/puzzles-privacy/"><span data-ru>Конфиденциальность</span><span data-en hidden>Privacy policy</span></a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art sokoban" aria-hidden="true"><div class="crate-grid"><i></i><i class="crate"></i><i></i><i class="goal"></i><i class="player"></i><i></i><i class="crate"></i><i></i><i class="goal"></i></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>Сокобан: Только толкай</span><span data-en hidden>Sokoban: Push Only</span></h3>
+            <p data-ru>Продумывайте маршруты, перемещайте ящики на отмеченные клетки и решайте логические задачи с разными правилами. Играйте без интернета.</p>
+            <p data-en hidden>Plan routes, push crates onto their targets and solve logic puzzles with varied rules. Play offline.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.pushonly" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://emberlane-gamedev.github.io/pushonly-privacy/"><span data-ru>Конфиденциальность</span><span data-en hidden>Privacy policy</span></a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art sector" aria-hidden="true"><div class="radar"><i></i><i></i><i></i><i></i><b>09</b></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>Сектор 9: шутер на выживание</span><span data-en hidden>Sector 9: Survival Shooter</span></h3>
+            <p data-ru>Выбирайте бойца, отражайте волны мутантов, развивайте способности и улучшайте штаб. Динамичный экшен с элементами roguelike и офлайн-режимом.</p>
+            <p data-en hidden>Choose a fighter, fend off mutant waves, unlock abilities and upgrade your headquarters. Fast-paced roguelike action with offline play.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.sektor9" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a><a class="text-link" href="https://emberlane-gamedev.github.io/sektor9-privacy/"><span data-ru>Конфиденциальность</span><span data-en hidden>Privacy policy</span></a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art solitaire" aria-hidden="true"><div class="playing one"><span>◆</span><b>✧</b></div><div class="playing two"><span>♣</span><b>♣</b></div><div class="playing three"><span>♥</span><b>♥</b></div></div>
+          <div class="game-details">
+            <div class="status dev"><span data-ru>В разработке</span><span data-en hidden>In development</span></div>
+            <h3><span data-ru>Солитер: Ассоциации</span><span data-en hidden>Solitaire: Associations</span></h3>
+            <p data-ru>Новый взгляд на привычную карточную головоломку: ищите связи между понятиями, раскладывайте карточки по категориям и открывайте новые уровни.</p>
+            <p data-en hidden>A fresh take on solitaire: discover connections between concepts, sort cards into categories, and unlock new levels.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="apps" aria-labelledby="apps-title">
+      <div class="section-head">
+        <h2 id="apps-title"><span data-ru>Наши приложения</span><span data-en hidden>Our apps</span></h2>
+        <p data-ru>Практичные инструменты для повседневных задач, работы и увлечений.</p>
+        <p data-en hidden>Practical tools for everyday life, work and hobbies.</p>
+      </div>
+      <div class="games utilities">
+        <article class="game">
+          <div class="game-art fishing" aria-hidden="true"><div class="weather-card"><div class="weather-sun"></div><div class="weather-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="water-lines"></div></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>Клёвый день: прогноз клёва</span><span data-en hidden>Fishing Day: Bite Forecast</span></h3>
+            <p data-ru>Планируйте рыбалку с прогнозом клёва на неделю, погодой по часам, сохранёнными местами и личным дневником улова.</p>
+            <p data-en hidden>Plan fishing trips with a weekly bite forecast, hourly weather, saved locations and a personal catch journal.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.klevyden" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art shifts" aria-hidden="true"><div class="calendar-art"><div class="calendar-top"></div><div class="calendar-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>График смен и праздники</span><span data-en hidden>Shift Schedule &amp; Holidays</span></h3>
+            <p data-ru>Настраивайте сменный график, отмечайте выходные и праздники, пользуйтесь виджетом и будильником по расписанию.</p>
+            <p data-en hidden>Set up shift rotations, track days off and holidays, and use schedule-based alarms and a home-screen widget.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.smeny" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="game-art scan" aria-hidden="true"><div class="scanner-art"><i></i><i></i><i></i><div class="barcode"></div></div></div>
+          <div class="game-details">
+            <div class="status"><span data-ru>Доступно в RuStore</span><span data-en hidden>Available on RuStore</span></div>
+            <h3><span data-ru>Глянул: сканер QR и штрихкодов</span><span data-en hidden>Gljanul: QR &amp; Barcode Scanner</span></h3>
+            <p data-ru>Сканируйте QR-коды, штрихкоды, чеки и квитанции, создавайте свои коды и сохраняйте историю на устройстве.</p>
+            <p data-en hidden>Scan QR codes, barcodes, receipts and bills, create your own codes and keep scan history on your device.</p>
+            <div class="game-actions"><a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.emberlane.qrscanner" target="_blank" rel="noopener noreferrer"><span data-ru>Открыть в RuStore</span><span data-en hidden>View on RuStore</span><span class="arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="about">
+      <div class="about">
+        <h2><span data-ru>О студии Emberlane</span><span data-en hidden>About Emberlane</span></h2>
+        <p data-ru>Emberlane — независимая студия мобильных игр и приложений. Мы делаем увлекательные игры и понятные инструменты для повседневных задач, уделяя внимание деталям, удобству и эстетике. Работаем над новыми проектами и улучшаем уже выпущенные продукты.</p>
+        <p data-en hidden>Emberlane is an independent mobile game and app studio. We build engaging games and useful everyday tools with an emphasis on detail, ease of use and thoughtful design. We develop new projects and continue improving our released products.</p>
+      </div>
+      <div id="contact" class="contact">
+        <div><h2><span data-ru>Поддержка и сотрудничество</span><span data-en hidden>Support &amp; enquiries</span></h2><p data-ru>Вопросы по играм и приложениям, обратная связь и деловые предложения.</p><p data-en hidden>Questions about our games and apps, feedback and business enquiries.</p></div>
+        <a class="email" href="mailto:emberlane.gamedev@gmail.com">emberlane.gamedev@gmail.com <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><div class="foot-row"><span>© <span id="year">2026</span> Emberlane Studio.</span><div class="foot-links"><a href="#games"><span data-ru>Игры</span><span data-en hidden>Games</span></a><a href="#apps"><span data-ru>Приложения</span><span data-en hidden>Apps</span></a><a href="https://www.rustore.ru/catalog/developer/o1mn24">RuStore</a><a href="#contact"><span data-ru>Контакты</span><span data-en hidden>Contact</span></a><a href="https://emberlane-gamedev.github.io/puzzles-privacy/"><span data-ru>Политика конфиденциальности игры «Пазлы»</span><span data-en hidden>Jigsaw Puzzles privacy policy</span></a></div></div><p class="note" data-ru>На этой странице нет форм сбора данных и сторонних аналитических скриптов. Сайт размещается на GitHub Pages.</p><p class="note" data-en hidden>This page contains no data collection forms or third-party analytics scripts. It is hosted on GitHub Pages.</p></div></footer>
+  <script>
+    (()=>{const buttons=[...document.querySelectorAll('[data-locale]')];const update=locale=>{const en=locale==='en';document.documentElement.lang=en?'en':'ru';document.querySelectorAll('[data-ru]').forEach(x=>x.hidden=en);document.querySelectorAll('[data-en]').forEach(x=>x.hidden=!en);buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.locale===locale)));document.title=en?'Emberlane Studio — games & apps':'Emberlane Studio — игры и приложения';const hero=document.querySelector('.hero');hero.setAttribute('aria-labelledby',en?'hero-title-en':'hero-title');};buttons.forEach(b=>b.addEventListener('click',()=>update(b.dataset.locale)));document.getElementById('year').textContent=new Date().getFullYear();})();
+  </script>
 </body>
 </html>
